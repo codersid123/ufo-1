@@ -1,0 +1,7 @@
+{
+  "testRunner": "vitest",
+  "reporters": ["json", "clear-text"],
+  "coverageAnalysis": "perTest",
+  "concurrency": 2,
+  "jsonReporter": { "fileName": "reports/mutation.json" }
+}
